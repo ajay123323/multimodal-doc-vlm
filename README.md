@@ -1,11 +1,14 @@
 # Multimodal Document Intelligence & VLM Fine-Tuning
 
+[![GitHub Repository](https://img.shields.io/badge/GitHub-multimodal--doc--vlm-181717?style=flat&logo=github&logoColor=white)](https://github.com/ajay123323/multimodal-doc-vlm)
 [![PyTorch](https://img.shields.io/badge/PyTorch-2.0+-EE4C2C?style=flat&logo=pytorch&logoColor=white)](https://pytorch.org/)
 [![Hugging Face](https://img.shields.io/badge/Hugging%20Face-PEFT%2FLoRA-FFD21E?style=flat&logo=huggingface&logoColor=black)](https://huggingface.co/)
 [![VLM](https://img.shields.io/badge/VLM-LLaVA-blue?style=flat)]()
-[![Metric](https://img.shields.io/badge/ANLS-0.885-brightgreen)]()
+[![ANLS Score](https://img.shields.io/badge/ANLS-0.885-brightgreen)]()
 
 An end-to-end Deep Learning repository for **Visual Document Understanding (VDU)** and information extraction by fine-tuning open-weight Vision-Language Models (VLMs like **LLaVA**) using **PyTorch**, Hugging Face **PEFT/LoRA**, mixed-precision (**FP16/BF16**), and **gradient checkpointing**.
+
+**Repository Link:** [https://github.com/ajay123323/multimodal-doc-vlm](https://github.com/ajay123323/multimodal-doc-vlm)
 
 ---
 
